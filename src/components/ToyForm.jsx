@@ -52,13 +52,6 @@ function ToyForm({ onAddToy }) {
         />
         <br />
         <input
-          type="text"
-          name="image"
-          placeholder="Enter a toy's image URL..."
-          className="input-text"
-        />
-        <br />
-        <input
           type="submit"
           name="submit"
           value="Create New Toy"
